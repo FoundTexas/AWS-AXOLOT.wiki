@@ -80,7 +80,7 @@ Adriana Inés López Sánchez
 Rodolfo León Gasca
 
 ## Herramientas y procesos
-| **Herramienta** | **Justificación** |
+| #### Herramienta | **Justificación** |
 | ------------- | ------------- |
 |Visual Studio Code|Será el entorno de desarrollo donde se trabajará la solución del proyecto.|
 |AWS connect|Se utilizarán aplicaciones cuya funcionalidad facilite la recolección de datos en la solución final. |
