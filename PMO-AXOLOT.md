@@ -10,7 +10,7 @@ Nuestra visión es enriquecer y agregar valor a el servicio de atención a clien
 
 ## Valores
 
-|Valores:||
+|**Valores:**||
 | ------------- | ------------- |
 |Respeto:| Los miembros de la Oficina de Planeación de Proyectos reconocemos que las ideas de los demás son tan válidas como las de uno mismo.|
 |Honestidad:| En la Oficina de Planeación de Proyectos nos comprometemos a dirigirnos siempre con la verdad y transparencia.|
@@ -77,3 +77,16 @@ Daniel Isaac Ruiz Cruz
 Adriana Inés López Sánchez
 #### Responsable de comunicación con el cliente: 
 Rodolfo León Gasca
+
+## Herramientas y procesos
+| **Herramienta** | **Justificación** |
+| ------------- | ------------- |
+|Visual Studio Code|Será el entorno de desarrollo donde se trabajará la solución del proyecto.|
+|AWS connect|Se utilizarán aplicaciones cuya funcionalidad facilite la recolección de datos en la solución final. |
+|Google Drive|Será el lugar donde se redactarán documentos de la PMO y documentación necesaria del proyecto.|
+|Github|Será el lugar donde se publicarán los avances del proyecto, así como la documentación de la PMO. |
+|Stack overflow|Se utilizará como una página de apoyo para solucionar problemas o resolver dudas técnicas del desarrollo.|
+|Clickup|Será el medio por el cual se organizarán las tareas y se llevará un programa del avance obtenido y esperado del proyecto. |
+|Slack|Será el medio de comunicación para el equipo, los administradores de proyecto, socio formador y personal docente.| 
+|Spotless|Será utilizará para darle un formato específico y estandarizado al código de la implementación. |
+
