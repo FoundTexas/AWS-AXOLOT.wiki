@@ -30,7 +30,7 @@ Nuestra visión es enriquecer y agregar valor a el servicio de atención a clien
 
 ## Modelo PMO 
 
-El modelo que se escogió para organizar y mantener la oficina de proyectos fue un modelo estilo Delivery. Esto se debe a que una Delivery PMO se enfoca, principalmente, en las entregas del producto, al igual que cuenta con un gran enfoque en cumplir los hitos relacionados a la planeación del proyecto, fechas límite y funcionalidad del producto a realizar. Es por ello que, al tener un proyecto de esta magnitud, es importante enfocarse más en los resultados obtenidos y siempre ver por el avance y cumplimiento de los requerimientos establecidos por el cliente. 
+El modelo que se escogió para organizar y mantener la oficina de proyectos fue un modelo estilo **Delivery**. Esto se debe a que una **Delivery** PMO se enfoca, principalmente, en las entregas del producto, al igual que cuenta con un gran enfoque en cumplir los hitos relacionados a la planeación del proyecto, fechas límite y funcionalidad del producto a realizar. Es por ello que, al tener un proyecto de esta magnitud, es importante enfocarse más en los resultados obtenidos y siempre ver por el avance y cumplimiento de los requerimientos establecidos por el cliente. 
 
 ## Roles y responsabilidades: 
 
