@@ -27,6 +27,7 @@ Nuestra visión es enriquecer y agregar valor a el servicio de atención a clien
 | Porcentaje de avance expectativa vs realidad | Semanalmente se revisara el avance de las actividades realizadas comparando el porcentaje de avance mediante a un tablero de Gantt teniendo un contraste con una expectativa previamente establecida |
 | Uso de Créditos AWS | Se establecerá un limite máximo por periodos de prueba para el uso de los créditos con fin de usar este recurso más eficientemente|
 | Listado de Bugs | Se llevara un control de los errores de ejecución para poder dar mantenimiento a estos y buscar establecer tareas de reparación de los mismos|
+| Optimización | Se llevara un control de la complejidad de los algoritmos en sus respectivos diagramas dentro de la documentación buscando tener la mayor eficiencia|
 
 ## Modelo PMO 
 
@@ -80,7 +81,8 @@ Adriana Inés López Sánchez
 Rodolfo León Gasca
 
 ## Herramientas y procesos
-| #### Herramienta | **Justificación** |
+#### Herramientas
+| **Herramienta** | **Justificación** |
 | ------------- | ------------- |
 |Visual Studio Code|Será el entorno de desarrollo donde se trabajará la solución del proyecto.|
 |AWS connect|Se utilizarán aplicaciones cuya funcionalidad facilite la recolección de datos en la solución final. |
@@ -90,4 +92,9 @@ Rodolfo León Gasca
 |Clickup|Será el medio por el cual se organizarán las tareas y se llevará un programa del avance obtenido y esperado del proyecto. |
 |Slack|Será el medio de comunicación para el equipo, los administradores de proyecto, socio formador y personal docente.| 
 |Spotless|Será utilizará para darle un formato específico y estandarizado al código de la implementación. |
+
+#### Procesos 
+|**Procesos de inicio**||
+| ------------- | ------------- |
+
 
