@@ -95,7 +95,7 @@ Rodolfo León Gasca
 
 #### Procesos 
 Responsable: Rodolfo León Gasca
-|**Procesos de inicio**||
+|**Procesos de inicio**|**Descripción**|
 | ------------- | ------------- |
 |Seleccionar Project Manager|Dentro del equipo se seleccionará a alguien para llevar un monitoreo y control| 
 |Dividir proyectos largos en fases|Para facilitar el control y los avances que se realizarán|
@@ -105,4 +105,49 @@ Responsable: Rodolfo León Gasca
 |Documentar suposiciones y restricciones|De acuerdo a la información brindada por el cliente se llevara se analizarán y documentaran las suposiciones y restricciones dentro del proyecto |
 |Desarrollar Project Charter|Se creará el charter con la información brindada por el cliente|
 
+Responsable: Diógenes Grajales Corona
+Procesos de Planeación**|**Descripción**|
+| ------------- | ------------- |
+|Determinar cómo se hará la planeación- parte de planes de manejo|Dentro del equipo se llegara a un acuerdo acerca de cómo se dividirá el proyecto y las áreas en las que se concentrara cada miembro del equipo|
+|Crear declaración de alcance del proyecto|Nos ayudará a determinar cuáles serán los resultados esperados|
+|Seleccionar equipo|Seleccionar personas con las que se llevará a cabo el desarrollo del proyecto|
+|Crear WBS y diccionario de WBS|Se desarrollara para poder tener un mejor control y gestión del proyecto|
+|Crear lista de actividades|Crear una lista con las actividades que se realizarán durante el desarrollo del proyecto|
+|Crear diagrama de network|Lista con las actividades que le corresponden a cada miembro del equipo|
+|Estimar los requisitos de los recursos|Se analizará y estimarán los créditos necesarios para poder hacer las pruebas y reconocimiento necesario a la plataforma de amazon connect.|
+|Estimar tiempos y costos|Determinar cuánto tiempo y costo se tomarán en el desarrollo de cada fase|
+|Determinar ruta crítica|Planificar el tiempo y plazos del proyecto|
+|Crear una agenda|Crear un itinerario en el cual se establezcan tiempos estimados de entrega, así como los tiempos máximos.|
+|Crear un presupuesto|Determinar créditos que serán otorgados
+|Determinar los estándares de calidad, procesos y métricas |Se seleccionará bajo que estándares se trabajara el proyecto. En este caso, se trabajará con el estándar IEEE SRS 830.|
+|Determinar roles y responsabilidades|Se asignan responsabilidades y tareas a cada miembro del equipo.|
+|Determinar los requerimientos de comunicación|Se determinará que se necesita para facilitar la comunicación con el cliente.|
+|Identificar riesgos, análisis de riesgos cualitativos y cuantitativos y planificación de respuestas|Se realizará un análisis de posibles amenazas, riesgos, así como tener un plan de control de riesgos.|
+|Finalizar los aspectos de “cómo ejecutar y controlar” aspectos de todos los planes de manejo|Se concluye con la planeación para dar pasó a la ejecución.|
+|Obtener aprobación formal del plan|Una vez solicitada, se otorgará aprobación formal para el proyecto y dará paso a la reunión de lanzamiento.|
+|Llevar a cabo la reunión de lanzamiento|Una vez que ya se cuenta con la planeación, se procederá a llevar a cabo la reunión que permitirá comenzar con el proyecto.|
 
+Responsable: Lidia Paola Díaz Ramírez
+|**Procesos de inicio**|**Descripción**|
+| ------------- | ------------- |
+
+Descripción
+Ejecutar el plan PM
+La oficina de gestión de proyecto (PMO), hará un análisis del plan de trabajo para su ejecución.
+Producir Alcance del Producto
+Se trabajará en las tareas y actividades previamente asignadas.
+Implementar cambios aprobados, detectar reparaciones, acciones preventivas y correctivas
+Llevar a cabo los cambios pertinentes previamente detectados, así como tomar de igual manera acciones para prevenir errores.
+Dar reconocimientos y recompensas
+Otorgar reconocimientos y recompensas a los involucrados.
+Tener reuniones de progreso
+Se tendrán reuniones cada cierto tiempo para verificar el avance que se lleva a cabo.
+Usar el sistema de autorización de trabajo
+Se trabajará en base a lo que se apruebe del proyecto.
+
+
+
+
+
+Monitoreo y Control
+Responsable: Daniel Isaac Ruíz Cruz
