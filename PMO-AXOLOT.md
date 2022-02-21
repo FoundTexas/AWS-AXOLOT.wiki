@@ -33,41 +33,47 @@ El modelo que se escogió para organizar y mantener la oficina de proyectos fue 
 
 ## Roles y responsabilidades: 
 
-### Project Manager: 
+#### Project Manager: 
 Gilberto Echeverría
 
-### AWS Senior Software Development Manager - Socio formador:
-Rosa Thomas
-Sandhya Edupuganti
-Carlos Salas
-David Atias
+#### AWS Senior Software Development Manager - Socio formador:
+* Rosa Thomas
+* Sandhya Edupuganti
+* Carlos Salas
+* David Atias
 
-### Profesora investigadora CCM: 
+#### Profesora investigadora CCM: 
 Juana Julieta Noguez
 
-Profesor de cátedra:
-Andrés Torres Moran
-Marlene Ofelia Sánchez Escobar
+### Profesores de cátedra:
+* Andrés Torres Moran
+* Marlene Ofelia Sánchez Escobar
 
-Coordinador de bloque TC3004B: Patricia Escamilla
+#### Coordinador de bloque TC3004B: 
+Patricia Escamilla
 
-Coordinador de bloque TC3005B: Jorge Valverde
+#### Coordinador de bloque TC3005B: 
+Jorge Valverde
 
-Desarrolladores:
-Rodolfo León Gasca				
-Lidia Paola Díaz Ramírez			
-Adriana Inés López Sánchez		
-Daniel Isaac Ruiz Cruz		
-Diógenes Grajales Corona		
+#### Desarrolladores:
+* Rodolfo León Gasca				
+* Lidia Paola Díaz Ramírez			
+* Adriana Inés López Sánchez		
+* Daniel Isaac Ruiz Cruz		
+* Diógenes Grajales Corona		
 
-Diseñadores: 
-Rodolfo León Gasca				
-Lidia Paola Díaz Ramírez			
-Adriana Inés López Sánchez		
-Daniel Isaac Ruiz Cruz		
-Diógenes Grajales Corona	
+#### Diseñadores: 
+* Rodolfo León Gasca				
+* Lidia Paola Díaz Ramírez			
+* Adriana Inés López Sánchez		
+* Daniel Isaac Ruiz Cruz		
+* Diógenes Grajales Corona	
 
-Responsable de información: Lidia Paola Díaz Ramírez
-Responsable de comunicación: Daniel Isaac Ruiz Cruz
-Responsable de servicio técnico: Adriana Inés López Sánchez
-Responsable de comunicación con el cliente: Rodolfo León Gasca
+#### Responsable de información: 
+Lidia Paola Díaz Ramírez
+#### Responsable de comunicación: 
+Daniel Isaac Ruiz Cruz
+#### Responsable de servicio técnico: 
+Adriana Inés López Sánchez
+#### Responsable de comunicación con el cliente: 
+Rodolfo León Gasca
