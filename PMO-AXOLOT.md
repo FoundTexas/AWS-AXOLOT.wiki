@@ -2,10 +2,11 @@
 
 ## Misión
 
-Desarrollar la implementación del programa requerido por AWS de manera eficiente y correcta de acuerdo a los requerimientos estipulados.
+Nuestra misión es desarrollar una implementación innovadora que, se conecte con la api de AWS con fin de proporcionar herramientas de valor para nuestros clientes.
 
 ## Visión
 
+Nuestra visión es enriquecer y agregar valor a el servicio de atención a clientes de AWS
 
 ## Values
 
