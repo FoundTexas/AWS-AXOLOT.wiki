@@ -33,16 +33,17 @@ El modelo que se escogió para organizar y mantener la oficina de proyectos fue 
 
 ## Roles y responsabilidades: 
 
-# Project Manager: 
+### Project Manager: 
 Gilberto Echeverría
 
-# AWS Senior Software Development Manager - Socio formador:
+### AWS Senior Software Development Manager - Socio formador:
 Rosa Thomas
 Sandhya Edupuganti
 Carlos Salas
 David Atias
 
-Profesora investigadora CCM: Juana Julieta Noguez
+### Profesora investigadora CCM: 
+Juana Julieta Noguez
 
 Profesor de cátedra:
 Andrés Torres Moran
