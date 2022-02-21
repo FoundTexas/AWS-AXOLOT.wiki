@@ -8,7 +8,13 @@ Nuestra misión es desarrollar una implementación innovadora que, se conecte co
 
 Nuestra visión es enriquecer y agregar valor a el servicio de atención a clientes de AWS
 
-## Values
+## Valores
+
+Valores:
+|Respeto:|Los miembros de la Oficina de Planeación de Proyectos reconocemos que las ideas de los demás son tan válidas como las de uno mismo.|
+|Honestidad:| En la Oficina de Planeación de Proyectos nos comprometemos a dirigirnos siempre con la verdad y transparencia.|
+|Integridad:| Para tomar en cuenta los intereses de los demás sin afectar a otros, así como esforzarse en conseguir los objetivos planteados.|
+
 
 ## KPIs
 
