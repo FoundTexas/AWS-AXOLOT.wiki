@@ -167,3 +167,6 @@ Responsable: Adriana Inés López Sánchez
 |Entregar el producto terminado|Se llevará a cabo la entrega del producto acordado con el cliente.|
 |Liberar recursos|En caso de recibir herramientas o recursos técnicos de parte del cliente o un tercero se libera el uso de estos devolviendo los recursos.|
 
+## Bibliografía
+
+Project Management Institute. (2017). Guía de los Fundamentos Para la Dirección de Proyectos (Guía del Pmbok): (Español): Vol. Sexta edición. Project Management Institute.
