@@ -96,5 +96,10 @@ Rodolfo León Gasca
 #### Procesos 
 |**Procesos de inicio**||
 | ------------- | ------------- |
+|Seleccionar Project Manager|Dentro del equipo se seleccionará a alguien para llevar un monitoreo y control| 
+|Dividir proyectos largos en fases|Para facilitar el control y los avances que se realizarán|
+|Identificar stakeholders|Identificar quienes son las personas las cuales se muestran interesadas en el desarrollo, así como en la solución del proyecto|
+|Documentar las necesidades del negocio|Se realizará documento SRS de acuerdo a la información brindada por el cliente, acerca de lo que necesita|
+
 
 
