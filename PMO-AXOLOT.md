@@ -1,4 +1,4 @@
-
+![](https://cdn.dribbble.com/users/3263437/screenshots/14991672/media/b44e63e748da8de54f1a7fa7664cedf6.jpg)
 
 ## Misión
 
@@ -12,7 +12,7 @@ Nuestra visión es enriquecer y agregar valor a el servicio de atención a clien
 
 |Valores:||
 | ------------- | ------------- |
-|Respeto:|Los miembros de la Oficina de Planeación de Proyectos reconocemos que las ideas de los demás son tan válidas como las de uno mismo.|
+|Respeto:| Los miembros de la Oficina de Planeación de Proyectos reconocemos que las ideas de los demás son tan válidas como las de uno mismo.|
 |Honestidad:| En la Oficina de Planeación de Proyectos nos comprometemos a dirigirnos siempre con la verdad y transparencia.|
 |Integridad:| Para tomar en cuenta los intereses de los demás sin afectar a otros, así como esforzarse en conseguir los objetivos planteados.|
 |Organización:| Tener constancia y un orden en las actividades o tareas que se realizarán.|
