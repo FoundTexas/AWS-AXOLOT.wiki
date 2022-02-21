@@ -105,8 +105,9 @@ Responsable: Rodolfo León Gasca
 |Documentar suposiciones y restricciones|De acuerdo a la información brindada por el cliente se llevara se analizarán y documentaran las suposiciones y restricciones dentro del proyecto |
 |Desarrollar Project Charter|Se creará el charter con la información brindada por el cliente|
 
+
 Responsable: Diógenes Grajales Corona
-Procesos de Planeación**|**Descripción**|
+|** Procesos de Planeación ** | **Descripción**|
 | ------------- | ------------- |
 |Determinar cómo se hará la planeación- parte de planes de manejo|Dentro del equipo se llegara a un acuerdo acerca de cómo se dividirá el proyecto y las áreas en las que se concentrara cada miembro del equipo|
 |Crear declaración de alcance del proyecto|Nos ayudará a determinar cuáles serán los resultados esperados|
@@ -127,27 +128,49 @@ Procesos de Planeación**|**Descripción**|
 |Obtener aprobación formal del plan|Una vez solicitada, se otorgará aprobación formal para el proyecto y dará paso a la reunión de lanzamiento.|
 |Llevar a cabo la reunión de lanzamiento|Una vez que ya se cuenta con la planeación, se procederá a llevar a cabo la reunión que permitirá comenzar con el proyecto.|
 
+
 Responsable: Lidia Paola Díaz Ramírez
-|**Procesos de inicio**|**Descripción**|
+|**Procesos de Ejecución**|**Descripción**|
 | ------------- | ------------- |
-
-Descripción
-Ejecutar el plan PM
-La oficina de gestión de proyecto (PMO), hará un análisis del plan de trabajo para su ejecución.
-Producir Alcance del Producto
-Se trabajará en las tareas y actividades previamente asignadas.
-Implementar cambios aprobados, detectar reparaciones, acciones preventivas y correctivas
-Llevar a cabo los cambios pertinentes previamente detectados, así como tomar de igual manera acciones para prevenir errores.
-Dar reconocimientos y recompensas
-Otorgar reconocimientos y recompensas a los involucrados.
-Tener reuniones de progreso
-Se tendrán reuniones cada cierto tiempo para verificar el avance que se lleva a cabo.
-Usar el sistema de autorización de trabajo
-Se trabajará en base a lo que se apruebe del proyecto.
+|Ejecutar el plan PM|La oficina de gestión de proyecto (PMO), hará un análisis del plan de trabajo para su ejecución.|
+|Producir Alcance del Producto|Se trabajará en las tareas y actividades previamente asignadas.|
+|Implementar cambios aprobados, detectar reparaciones, acciones preventivas y correctivas|Llevar a cabo los cambios pertinentes previamente detectados, así como tomar de igual manera acciones para prevenir errores.|
+|Dar reconocimientos y recompensas|Otorgar reconocimientos y recompensas a los involucrados.|
+|Tener reuniones de progreso|Se tendrán reuniones cada cierto tiempo para verificar el avance que se lleva a cabo.|
+|Usar el sistema de autorización de trabajo|Se trabajará en base a lo que se apruebe del proyecto.|
 
 
-
-
-
-Monitoreo y Control
 Responsable: Daniel Isaac Ruíz Cruz
+|**Monitoreo y Control**|**Descripción**|
+| ------------- | ------------- |
+|Medir en contra de las líneas de bases de medición de desempeño|Se crearán métricas basadas en las tareas realizadas por cada integrante, así como la fecha límite y el tiempo que se tardó en completarla. Con esta información, se podrá medir el desempeño de cada integrante. |
+|Medir de acuerdo a los planes de administración|Se comparará el trabajo realizado en un cierto periodo de tiempo, así como el tiempo invertido, con el plan de desarrollo antes estipulado. Con esto se podrá visualizar si |se van realizando las tareas a tiempo o existe un retraso.|
+|Determinar variaciones y si justifican acciones a corregir o cambios|Se llevará un registro de todos los cambios que se hagan durante la realización del proyecto, así como los errores encontrados en la ejecución. Con esto se tendrá un mayor control sobre qué , cuándo y porqué se corrigió.|
+|Verificación de alcances|Se establecerán los objetivos y alcance del proyecto, en concordancia con la visión que tiene el socio formador y las expectativas del equipo de desarrollo. |
+|Gestiones de configuración|Se realizará un plan de pruebas, las cuales estarán enfocadas en identificar errores o fallas que pongan en riesgo la integridad y la calidad del producto. De esta manera se asegurará que, durante todo el proceso, se pueda tener un producto de calidad y funcional.| 
+|Recomendar cambios, reparación de defectos, prevenir y corregir acciones|Se propondrá un formato de propuesta para hacer cambios o alguna otra modificación significativa al programa de desarrollo, el cual será revisado y autorizado por el project manager y los miembros del equipo para su implementación.|
+|Cambios de control integrados|Se revisaran todos los cambios y se registraran e integrarán dentro de la documentación.|
+|Aprobar cambios, reparación de defectos, prevenir y corregir acciones|Se autorizan los cambios necesarios para el correcto funcionamiento. Los cuales incluyen errores y plan de prevención de los mismos.|
+|Utilizar registros de problemas|Se registrarán los problemas encontrados junto con su solución en caso de que se presente el mismo problema en el futuro.|
+|Facilitar la resolución de problemas|Se establecerá un diccionario con los problemas presentados en toda la etapa del desarrollo, de tal manera que los desarrolladores puedan visualizar fácilmente que hacer en caso de presentarse con un error anteriormente corregido. |
+|Crear pronósticos|Se establecerán pronósticos de acuerdo al tiempo aproximado de ejecución para cada requerimiento establecido por el cliente, con el fin de tener un margen de referencia para evaluar el avance del producto. |
+
+
+Responsable: Adriana Inés López Sánchez
+|**Procesos de Cierre**|**Descripción**|
+| ------------- | ------------- |
+Desarrollar procedimientos de cierre
+La oficina se apegará a los planes de despliegue del producto y la entrega al cliente.
+Completar el cierre total del contrato
+En este proceso se revisará el contrato establecido anteriormente con el cliente asegurándose de cumplir con lo estipulado
+Confirmar que el trabajo se ha realizado según los requisitos
+Se revisarán los requerimientos establecidos en el documento SRS asegurándose de cumplir con todas las funcionalidades acordadas.
+Obtener aceptación formal del producto
+En este proceso se buscará la revisión de cierre de parte del socio formador y los profesores encargados del proyecto.
+Reporte final de performance
+Se realizará un Reporte de acuerdo con el análisis de los resultados obtenidos con los KPIs para medir el rendimiento del proyecto.
+Entregar el producto terminado
+Se llevará a cabo la entrega del producto acordado con el cliente.
+Liberar recursos
+En caso de recibir herramientas o recursos técnicos de parte del cliente o un tercero se libera el uso de estos devolviendo los recursos.
+
