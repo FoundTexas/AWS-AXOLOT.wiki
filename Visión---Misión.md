@@ -1,2 +1,0 @@
-## Misión
-## Visión
