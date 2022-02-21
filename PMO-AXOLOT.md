@@ -27,6 +27,6 @@ Nuestra visión es enriquecer y agregar valor a el servicio de atención a clien
 | Porcentaje de avance expectativa vs realidad | Semanalmente se revisara el avance de las actividades realizadas comparando el porcentaje de avance mediante a un tablero de Gantt teniendo un contraste con una expectativa previamente establecida |
 | Uso de Créditos AWS | Se establecerá un limite máximo por periodos de prueba para el uso de los créditos con fin de usar este recurso más eficientemente|
 
-##Modelo PMO 
+## Modelo PMO 
 
 El modelo que se escogió para organizar y mantener la oficina de proyectos fue un modelo estilo Delivery. Esto se debe a que una Delivery PMO se enfoca, principalmente, en las entregas del producto, al igual que cuenta con un gran enfoque en cumplir los hitos relacionados a la planeación del proyecto, fechas límite y funcionalidad del producto a realizar. Es por ello que, al tener un proyecto de esta magnitud, es importante enfocarse más en los resultados obtenidos y siempre ver por el avance y cumplimiento de los requerimientos establecidos por el cliente. 
