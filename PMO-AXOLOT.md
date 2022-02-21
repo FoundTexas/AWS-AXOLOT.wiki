@@ -107,7 +107,7 @@ Responsable: Rodolfo León Gasca
 
 
 Responsable: Diógenes Grajales Corona
-|** Procesos de Planeación ** | **Descripción**|
+| **Procesos de Planeación** | **Descripción**|
 | ------------- | ------------- |
 |Determinar cómo se hará la planeación- parte de planes de manejo|Dentro del equipo se llegara a un acuerdo acerca de cómo se dividirá el proyecto y las áreas en las que se concentrara cada miembro del equipo|
 |Crear declaración de alcance del proyecto|Nos ayudará a determinar cuáles serán los resultados esperados|
@@ -159,18 +159,11 @@ Responsable: Daniel Isaac Ruíz Cruz
 Responsable: Adriana Inés López Sánchez
 |**Procesos de Cierre**|**Descripción**|
 | ------------- | ------------- |
-Desarrollar procedimientos de cierre
-La oficina se apegará a los planes de despliegue del producto y la entrega al cliente.
-Completar el cierre total del contrato
-En este proceso se revisará el contrato establecido anteriormente con el cliente asegurándose de cumplir con lo estipulado
-Confirmar que el trabajo se ha realizado según los requisitos
-Se revisarán los requerimientos establecidos en el documento SRS asegurándose de cumplir con todas las funcionalidades acordadas.
-Obtener aceptación formal del producto
-En este proceso se buscará la revisión de cierre de parte del socio formador y los profesores encargados del proyecto.
-Reporte final de performance
-Se realizará un Reporte de acuerdo con el análisis de los resultados obtenidos con los KPIs para medir el rendimiento del proyecto.
-Entregar el producto terminado
-Se llevará a cabo la entrega del producto acordado con el cliente.
-Liberar recursos
-En caso de recibir herramientas o recursos técnicos de parte del cliente o un tercero se libera el uso de estos devolviendo los recursos.
+|Desarrollar procedimientos de cierre|La oficina se apegará a los planes de despliegue del producto y la entrega al cliente.|
+|Completar el cierre total del contrato|En este proceso se revisará el contrato establecido anteriormente con el cliente asegurándose de cumplir con lo estipulado.|
+|Confirmar que el trabajo se ha realizado según los requisitos|Se revisarán los requerimientos establecidos en el documento SRS asegurándose de cumplir con todas las funcionalidades acordadas.|
+|Obtener aceptación formal del producto|En este proceso se buscará la revisión de cierre de parte del socio formador y los profesores encargados del proyecto.|
+|Reporte final de performance|Se realizará un Reporte de acuerdo con el análisis de los resultados obtenidos con los KPIs para medir el rendimiento del proyecto.|
+|Entregar el producto terminado|Se llevará a cabo la entrega del producto acordado con el cliente.|
+|Liberar recursos|En caso de recibir herramientas o recursos técnicos de parte del cliente o un tercero se libera el uso de estos devolviendo los recursos.|
 
