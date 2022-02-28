@@ -168,8 +168,9 @@ Responsable: Adriana Inés López Sánchez
 |Liberar recursos|En caso de recibir herramientas o recursos técnicos de parte del cliente o un tercero se libera el uso de estos devolviendo los recursos.|
 
 ## WBS
-|Liga a diccionario WBS: https://docs.google.com/spreadsheets/d/1O4IR9C26QS-VBLOdb8RWqRXhaXsQ7q7Yxv2aHlCrGS0/edit?usp=sharing |
-|Liga a diagrama WBS: https://drive.google.com/file/d/152e8FtKHqw1CsrbDuI116mOAlp4vUBP-/view?usp=sharing |
+Liga a diccionario WBS: https://docs.google.com/spreadsheets/d/1O4IR9C26QS-VBLOdb8RWqRXhaXsQ7q7Yxv2aHlCrGS0/edit?usp=sharing
+
+Liga a diagrama WBS: https://drive.google.com/file/d/152e8FtKHqw1CsrbDuI116mOAlp4vUBP-/view?usp=sharing 
 
 ## Bibliografía
 
