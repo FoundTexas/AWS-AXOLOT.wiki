@@ -173,7 +173,9 @@ Liga a diccionario WBS: https://docs.google.com/spreadsheets/d/1O4IR9C26QS-VBLOd
 Liga a diagrama WBS: https://drive.google.com/file/d/152e8FtKHqw1CsrbDuI116mOAlp4vUBP-/view?usp=sharing 
 
 ## Project Charter
-Liga a documento de Project Charter: https://docs.google.com/document/d/1WMZBY-Va_3SpxRiMVW2zgW_lUfFOcOVI/edit?usp=sharing&ouid=111929301478617411643&rtpof=true&sd=true
+Liga a documento de Project Charter(Versión 1): https://docs.google.com/document/d/1Wm_yRJuRXxVhZamWvMA9ruxup4fA2m-J/edit?usp=sharing&ouid=111929301478617411643&rtpof=true&sd=true
+
+Liga a documento de Project Charter(Versión 2): https://docs.google.com/document/d/1WMZBY-Va_3SpxRiMVW2zgW_lUfFOcOVI/edit?usp=sharing&ouid=111929301478617411643&rtpof=true&sd=true
 
 ## Bibliografía
 
